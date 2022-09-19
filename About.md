@@ -4,7 +4,7 @@ Given the length of 3 sides of a valid triangle. This chart prints the triangle'
 
 
 ## Software 
-This flowchart is programmed by Flowgorithm.
+This flowchart is programmed by Flowgorithm. [Download Flowgorithm](http://www.flowgorithm.org/download/index.html)
 
 ## Screenshot
 ![Screen 1](https://www.proofro.com/other/Flowcharts/1/2.png)
